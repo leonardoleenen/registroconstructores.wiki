@@ -1,4 +1,3 @@
-#  Proveedores
 Esta es la documentación de las APIs del sistema Contratar que utilizan principalmente Sonda.Framework.Website.Web.
 
 ## GetSmall
