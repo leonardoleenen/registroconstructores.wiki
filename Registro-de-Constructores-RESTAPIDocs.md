@@ -1,4 +1,3 @@
-# Registro de Constructores RESTAPIDocs
 Esta es la documentación de las APIs del sistema Contratar que utilizan principalmente Sonda.Framework.Website.Web.
 
 ## Endpoints que requieren autenticación
