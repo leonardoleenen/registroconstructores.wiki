@@ -1,4 +1,4 @@
-Esta es la documentación de las APIs del sistema Contratar que utilizan principalmente Sonda.Framework.Website.Web.
+Esta es la documentación de las APIs del sistema Contratar que se utiliza principalmente desde Sonda.Framework.Website.Web.
 
 ## Endpoints que requieren autenticación
 Los Endpoints  requieren que se incluya una cookie válida en el encabezado de la solicitud. Debe adquirir la cookie desde el  inicio de sesión.
