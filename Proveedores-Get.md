@@ -2,7 +2,7 @@
 Esta es la documentación de las APIs del sistema Contratar que utilizan principalmente Sonda.Framework.Website.Web.
 
 ## Get
-Obtiene los detalles del proveedor con su información básica.
+Obtiene los datos del proveedor para la Preinscripción.
 
 **URL**  :  `/API/Proveedores/Get/:id/`
 
@@ -22,18 +22,18 @@ Obtiene los detalles del proveedor con su información básica.
 
 **Código de estado**  :  `200 OK`
 
-**Contenido** : Servicios.DataContracts.`ProveedorSmallOutputDataContract`
+**Contenido** : Servicios.DataContracts.`PreinscripcionProveedorOutputDataContract`
     
     {
 	"InformacionEmpresa": {
 		"Id": 0,
 		"tipoProveedor": 7,
 		"TiposEmpresa": [3],
-		"RazonSocial": "Empresa S.R.L.",
+		"RazonSocial": "EMPRESA S.R.L.",
 		"NombreFantasia": "",
-		"NumeroCuit": "30691843587",
+		"NumeroCuit": "30600043000",
 		"NumeroRegistroConstructores": "9972",
-		"CorreoElectronicoInstitucional": "30691843587@cysonline.com.ar"
+		"CorreoElectronicoInstitucional": "30600043000@email.com"
 	},
 	"InformacionBasicaDC": null,
 	"DatosPersonaFisica": null,
@@ -42,18 +42,18 @@ Obtiene los detalles del proveedor con su información básica.
 		"IdUsuario": "3f26d307-54cb-493c-93cc-7e5d3e378e30",
 		"DatosPersona": {
 			"Id": 92370,
-			"Nombre": "Cecilia Ines",
-			"Apellido": "Patiño",
-			"NumeroCuit": "27-12665312-9",
+			"Nombre": "Nombre",
+			"Apellido": "Apellido",
+			"NumeroCuit": "27-12345678-0",
 			"TipoDocumentoIdentidad": 1,
 			"DescripcionDocumentoIdentidad": "DNI",
-			"NumeroDocumento": "12665312",
-			"NombreUsuario": "cecilia",
+			"NumeroDocumento": "12345678",
+			"NombreUsuario": "username",
 			"DescripcionPais": null,
 			"IdPais": 0,
 			"EstadoCivil": false,
-			"Email": "correo_ofuscado@mail.com",
-			"EmailAlternativo": "fcenturion@cysonline.com.ar",
+			"Email": "correo@mail.com",
+			"EmailAlternativo": "alternativo@email.com",
 			"LimiteOferta": false,
 			"MontoLimiteOferta": "0,00",
 			"EsAdministradorLegitimado": true,
