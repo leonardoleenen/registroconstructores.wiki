@@ -12,6 +12,7 @@ Genera reporte PDF a partir de un identificador de proveedor y Fecha emisión.
 
 **Parámetros de URL** : 
 `id=[long]` Id del proveedor
+
 `fecha=[DateTime]` Consulta de fecha emisión histórica
 
 **Método de la solicitud**  :  `GET`
