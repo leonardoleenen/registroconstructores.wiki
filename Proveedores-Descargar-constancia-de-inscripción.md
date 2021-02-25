@@ -10,7 +10,8 @@ Genera reporte PDF a partir de un identificador de proveedor y Fecha emisión.
 **CURL**: 
 `curl -X GET http://host/API/Proveedores/DescargarConstanciaDeInscripcion?id=12481&fecha=2021-02-25`
 
-**Parámetros de URL** : 
+**Parámetros de URL**:
+
 `id=[long]` Id del proveedor
 
 `fecha=[DateTime]` Consulta de fecha emisión histórica
