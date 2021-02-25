@@ -6,4 +6,5 @@ Los Endpoints  requieren que se incluya una cookie válida en el encabezado de l
 
 ### Relacionado con el Proveedor
 > Obtener proveedor  [GetSmall](Proveedores-GetSmall)
+
 > Obtener proveedor  [Obtener Datos Constancia](Proveedores-Obtener-Datos-Constancia)
