@@ -102,8 +102,7 @@ Obtiene los detalles del proveedor con su Constancia Histórica Inscripción.
 
 	{
 	   Se ha producido un problema al intentar mostrar la página.
-	   Código: 000####
-	   SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
+	   Código: 000####	   
 	}
 
 ### O
@@ -116,8 +115,9 @@ Obtiene los detalles del proveedor con su Constancia Histórica Inscripción.
 
 	{
 	   Se ha producido un problema al intentar mostrar la página.
-	   Código: 000####
-	   SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
+	   Código: 000####	   
 	}
 
 ## Notas
+*Con el código de error que muestra la página, puede obtener el detalle de este desde la tabla [ErrorSeac]
+>SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
