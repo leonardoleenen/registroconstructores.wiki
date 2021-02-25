@@ -26,7 +26,7 @@ Obtiene los detalles del proveedor con su Constancia Histórica Inscripción.
 
 **Código de estado**  :  `200 OK`
 
-**Contenido** : Servicios.DataContracts.`ProveedorSmallOutputDataContract`
+**Contenido** : Servicios.DataContracts.Proveedor.`ConstanciaInscripcionDataContract`
     
 	{
 		"FechaConsulta": "25/2/2021",
