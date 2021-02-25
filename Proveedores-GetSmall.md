@@ -3,11 +3,17 @@ Esta es la documentación de las APIs del sistema Contratar que utilizan princip
 
 ## GetSmall
 Obtiene los detalles del proveedor con su información básica.
+
 **URL**  :  `/API/Proveedores/GetSmall/:id/`
+
 **CURL**: `curl -X GET http://host/API/Proveedores/GetSmall?id=12481`
+
 **Parámetros de URL** : `id=[long]` Id del proveedor
+
 **Método de la solicitud**  :  `GET`
+
 **Requiere autenticación**  : Si
+
 **Permisos requeridos**  : Ninguno
  
 ## Respuesta exitosa
