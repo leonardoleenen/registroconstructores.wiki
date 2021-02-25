@@ -1,4 +1,4 @@
-#  Proveedores
+##  ProveedoresController : BaseController
 
 Esta es la documentación de las APIs del sistema Contratar que se utiliza principalmente desde Sonda.Framework.Website.Web.
 
