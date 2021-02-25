@@ -1,4 +1,4 @@
-#  ProveedoresController : BaseController
+##  ProveedoresController : BaseController
 
 Esta es la documentación de las APIs del sistema Contratar que se utiliza principalmente desde Sonda.Framework.Website.Web.
 
@@ -103,7 +103,7 @@ Obtiene los detalles del proveedor con su Constancia Histórica Inscripción.
 	{
 	   Se ha producido un problema al intentar mostrar la página.
 	   Código: 000####
-           SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
+	   SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
 	}
 
 ### O
@@ -117,7 +117,7 @@ Obtiene los detalles del proveedor con su Constancia Histórica Inscripción.
 	{
 	   Se ha producido un problema al intentar mostrar la página.
 	   Código: 000####
-           SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
+	   SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
 	}
 
 ## Notas
