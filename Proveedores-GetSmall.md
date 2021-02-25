@@ -1,19 +1,13 @@
-## ProveedoresController : BaseController
-Esta es la documentación de las APIs del sistema Contratar que se utiliza principalmente desde Sonda.Framework.Website.Web.
+##  ProveedoresController : BaseController
+Esta es la documentación de las APIs del sistema Contratar que utilizan principalmente Sonda.Framework.Website.Web.
 
 ## GetSmall
 Obtiene los detalles del proveedor con su información básica.
-
 **URL**  :  `/API/Proveedores/GetSmall/:id/`
-
 **CURL**: `curl -X GET http://host/API/Proveedores/GetSmall?id=12481`
-
 **Parámetros de URL** : `id=[long]` Id del proveedor
-
 **Método de la solicitud**  :  `GET`
-
 **Requiere autenticación**  : Si
-
 **Permisos requeridos**  : Ninguno
  
 ## Respuesta exitosa
@@ -61,7 +55,8 @@ Obtiene los detalles del proveedor con su información básica.
 
 	{
 	   Se ha producido un problema al intentar mostrar la página.
-	   Código: 0007596
+	   Código: 000####
+	   SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
 	}
 
 ### O
@@ -74,7 +69,8 @@ Obtiene los detalles del proveedor con su información básica.
 
 	{
 	   Se ha producido un problema al intentar mostrar la página.
-	   Código: 0007597
+	   Código: 000####
+	   SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
 	}
 
 ## Notas
