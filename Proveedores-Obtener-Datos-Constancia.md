@@ -119,5 +119,5 @@ Obtiene los detalles del proveedor con su Constancia Histórica Inscripción.
 	}
 
 ## Notas
-*Con el código de error que muestra la página, puede obtener el detalle de este desde la tabla [ErrorSeac]
+* Con el código de error que muestra la página, puede obtener el detalle de este desde la tabla [ErrorSeac]
 >SELECT [Mensaje] FROM [ErrorSeac] WHERE IdError = @Codigo
