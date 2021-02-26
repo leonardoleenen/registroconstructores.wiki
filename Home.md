@@ -13,15 +13,17 @@ Los Endpoints  requieren que se incluya una cookie válida en el encabezado de l
 
 > Obtener documentos [ObtenerDocumentosDelProveedor](Proveedores-obtener-documentos)
 
-
-### Datos del constructor
-> Obtener proveedor para la Preinscripción [Get](Proveedores-Get)
-
-> Obtener proveedor con Datos básicos [GetSmall](Proveedores-GetSmall)
-
 > Obtener Datos Constancia [Obtener Datos Constancia](Proveedores-Obtener-Datos-Constancia)
 
 > Descargar constancia de inscripción [Obtener Datos Constancia](Proveedores-Descargar-constancia-de-inscripción)
+
+### Pre inscripción de empresa
+> Obtener proveedor para la Preinscripción [Get](Proveedores-Get)
+
+### Declaración Jurada de Obras
+> Obtener proveedor con Datos básicos [GetSmall](Proveedores-GetSmall)
+
+
 
 ### Relacionado con los Parámetros
 
