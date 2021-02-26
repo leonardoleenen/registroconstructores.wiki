@@ -23,8 +23,8 @@ Los Endpoints  requieren que se incluya una cookie válida en el encabezado de l
 ### Declaración Jurada de Obras
 > Obtener proveedor con Datos básicos [GetSmall](Proveedores-GetSmall)
 
-Registro Constructores 
-> Graba los datos del proveedor. [Insertar](RegistroConstructores-Insertar)
+### Registro Constructores 
+> Graba los datos del proveedor [Insertar](RegistroConstructores-Insertar)
 
 ### Parámetros
 
