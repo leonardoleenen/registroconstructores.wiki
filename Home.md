@@ -7,9 +7,12 @@ Los Endpoints  requieren que se incluya una cookie válida en el encabezado de l
 
 ### Datos del constructor
 
-> Obtener datos base computable anual proveedor [ObtenerDatosBaseComputableAnualProveedor](Proveedores-obtener-datos-base-computable-anual-proveedor)
+> Obtener datos base computable anual [ObtenerDatosBaseComputableAnualProveedor](Proveedores-obtener-datos-base-computable-anual-proveedor)
 
-> Obtener datos factor multiplicador proveedor [ObtenerDatosFactorMultiplicadorProveedor](Proveedores-Obtener-Datos-Factor-Multiplicador)
+> Obtener datos factor multiplicador [ObtenerDatosFactorMultiplicadorProveedor](Proveedores-Obtener-Datos-Factor-Multiplicador)
+
+> Obtener documentos [ObtenerDocumentosDelProveedor](Proveedores-obtener-documentos)
+
 
 ### Datos del constructor
 > Obtener proveedor para la Preinscripción [Get](Proveedores-Get)
