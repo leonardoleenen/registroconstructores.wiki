@@ -24,8 +24,8 @@ Los Endpoints  requieren que se incluya una cookie válida en el encabezado de l
 > Obtener proveedor con Datos básicos [GetSmall](Proveedores-GetSmall)
 
 Registro Constructores 
-> Descargar Tipos de Documentos [Obtener Tipos de Documentos](Maestros-Documentos)
+> Graba los datos del proveedor. [Insertar](RegistroConstructores-Insertar)
 
 ### Parámetros
 
-> Descargar Tipos de Documentos [Obtener Tipos de Documentos](Maestros-Documentos)
+> Descargar Tipos de Documentos [ObtenerTiposDocumentos](Maestros-Documentos)
