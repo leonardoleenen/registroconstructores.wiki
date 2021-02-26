@@ -5,10 +5,11 @@ Esta es la documentación de las APIs del sistema Contratar que se utiliza princ
 ### Endpoints que requieren autenticación
 Los Endpoints  requieren que se incluya una cookie válida en el encabezado de la solicitud. Debe adquirir la cookie desde el  inicio de sesión.
 
-### Relacionado con el Proveedor
+### Datos del constructor
 
 > Obtener datos base computable anual proveedor [ObtenerDatosBaseComputableAnualProveedor](Proveedores-obtener-datos-base-computable-anual-proveedor)
 
+### Datos del constructor
 > Obtener proveedor para la Preinscripción [Get](Proveedores-Get)
 
 > Obtener proveedor con Datos básicos [GetSmall](Proveedores-GetSmall)
