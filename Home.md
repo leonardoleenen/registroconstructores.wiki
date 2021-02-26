@@ -23,8 +23,6 @@ Los Endpoints  requieren que se incluya una cookie válida en el encabezado de l
 ### Declaración Jurada de Obras
 > Obtener proveedor con Datos básicos [GetSmall](Proveedores-GetSmall)
 
-
-
-### Relacionado con los Parámetros
+### Parámetros
 
 > Descargar Tipos de Documentos [Obtener Tipos de Documentos](Maestros-Documentos)
